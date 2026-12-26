@@ -1,0 +1,1073 @@
+{
+ "1": {
+  "file": "gift_5170145012310081615.tgs",
+  "size": 25528,
+  "name": "Сердце",
+  "telegram_gift_id": "5170145012310081615",
+  "price": 15
+ },
+ "2": {
+  "file": "gift_5170233102089322756.tgs",
+  "size": 51240,
+  "name": "Мишка",
+  "telegram_gift_id": "5170233102089322756",
+  "price": 15
+ },
+ "3": {
+  "file": "gift_5170250947678437525.tgs",
+  "size": 10199,
+  "name": "Подарок",
+  "telegram_gift_id": "5170250947678437525",
+  "price": 25
+ },
+ "4": {
+  "file": "gift_5168103777563050263.tgs",
+  "size": 48324,
+  "name": "Роза",
+  "telegram_gift_id": "5168103777563050263",
+  "price": 25
+ },
+ "5": {
+  "file": "gift_5170144170496491616.tgs",
+  "size": 19679,
+  "name": "Торт",
+  "telegram_gift_id": "5170144170496491616",
+  "price": 50
+ },
+ "6": {
+  "file": "gift_5170314324215857265.tgs",
+  "size": 48433,
+  "name": "Букет",
+  "telegram_gift_id": "5170314324215857265",
+  "price": 50
+ },
+ "7": {
+  "file": "gift_5170564780938756245.tgs",
+  "size": 55268,
+  "name": "Ракета",
+  "telegram_gift_id": "5170564780938756245",
+  "price": 50
+ },
+ "8": {
+  "file": "gift_6028601630662853006.tgs",
+  "size": 42245,
+  "name": "Шампанское",
+  "telegram_gift_id": "6028601630662853006",
+  "price": 50
+ },
+ "9": {
+  "file": "gift_5168043875654172773.tgs",
+  "size": 60319,
+  "name": "Кубок",
+  "telegram_gift_id": "5168043875654172773",
+  "price": 100
+ },
+ "10": {
+  "file": "gift_5170690322832818290.tgs",
+  "size": 61230,
+  "name": "Кольцо",
+  "telegram_gift_id": "5170690322832818290",
+  "price": 100
+ },
+ "11": {
+  "file": "gift_5170521118301225164.tgs",
+  "size": 47932,
+  "name": "Бриллиант",
+  "telegram_gift_id": "5170521118301225164",
+  "price": 100
+ },
+ "12": {
+  "file": "gift_5897593557492957738.tgs",
+  "size": 8014,
+  "name": "Цилиндр",
+  "telegram_gift_id": "5897593557492957738",
+  "price": 250
+ },
+ "13": {
+  "file": "gift_5933590374185435592.tgs",
+  "size": 28679,
+  "name": "Шут",
+  "telegram_gift_id": "5933590374185435592",
+  "price": 250
+ },
+ "14": {
+  "file": "gift_5933531623327795414.tgs",
+  "size": 24578,
+  "name": "Волшебная лампа",
+  "telegram_gift_id": "5933531623327795414",
+  "price": 300
+ },
+ "15": {
+  "file": "gift_5983259145522906006.tgs",
+  "size": 35247,
+  "name": "Зимний венок",
+  "telegram_gift_id": "5983259145522906006",
+  "price": 200
+ },
+ "16": {
+  "file": "gift_5868290979907241513.tgs",
+  "size": 52415,
+  "name": "Мишка Ангел",
+  "telegram_gift_id": "5868290979907241513",
+  "price": 50
+ },
+ "17": {
+  "file": "gift_5167939598143193218.tgs",
+  "size": 41442,
+  "name": "Sakura Flower",
+  "telegram_gift_id": "5167939598143193218",
+  "price": 25
+ },
+ "18": {
+  "file": "gift_5170594532177215681.tgs",
+  "size": 58063,
+  "name": "Lol Pop",
+  "telegram_gift_id": "5170594532177215681",
+  "price": 15
+ },
+ "19": {
+  "file": "gift_5773668482394620318.tgs",
+  "size": 60018,
+  "name": "Easter Egg",
+  "telegram_gift_id": "5773668482394620318",
+  "price": 200
+ },
+ "20": {
+  "file": "gift_5773725897517433693.tgs",
+  "size": 64438,
+  "name": "Spring Basket",
+  "telegram_gift_id": "5773725897517433693",
+  "price": 150
+ },
+ "21": {
+  "file": "gift_5773791997064119815.tgs",
+  "size": 65445,
+  "name": "Holiday Cake",
+  "telegram_gift_id": "5773791997064119815",
+  "price": 75
+ },
+ "22": {
+  "file": "gift_5775955135867913556.tgs",
+  "size": 61840,
+  "name": "Gravestone",
+  "telegram_gift_id": "5775955135867913556",
+  "price": 15000
+ },
+ "23": {
+  "file": "gift_5775966332847654507.tgs",
+  "size": 62714,
+  "name": "Myth Mask",
+  "telegram_gift_id": "5775966332847654507",
+  "price": 500
+ },
+ "24": {
+  "file": "gift_5776227780391864916.tgs",
+  "size": 29726,
+  "name": "Coffin",
+  "telegram_gift_id": "5776227780391864916",
+  "price": 5000
+ },
+ "25": {
+  "file": "gift_5782984811920491178.tgs",
+  "size": 25081,
+  "name": "B-Day Candle",
+  "telegram_gift_id": "5782984811920491178",
+  "price": 350
+ },
+ "26": {
+  "file": "gift_5782988952268964995.tgs",
+  "size": 19762,
+  "name": "Desk Calendar",
+  "telegram_gift_id": "5782988952268964995",
+  "price": 150
+ },
+ "27": {
+  "file": "gift_5783075783622787539.tgs",
+  "size": 16899,
+  "name": "Homemade Cake",
+  "telegram_gift_id": "5783075783622787539",
+  "price": 500
+ },
+ "28": {
+  "file": "gift_5807641025165919973.tgs",
+  "size": 38460,
+  "name": "Desk Calendar",
+  "telegram_gift_id": "5807641025165919973",
+  "price": 100
+ },
+ "29": {
+  "file": "gift_5818708013426410448.tgs",
+  "size": 24993,
+  "name": "Paper Plane",
+  "telegram_gift_id": "5818708013426410448",
+  "price": 500
+ },
+ "30": {
+  "file": "gift_5821205665758053411.tgs",
+  "size": 24509,
+  "name": "Eternal Candle",
+  "telegram_gift_id": "5821205665758053411",
+  "price": 25
+ },
+ "31": {
+  "file": "gift_5821261908354794038.tgs",
+  "size": 25004,
+  "name": "Spy Agaric",
+  "telegram_gift_id": "5821261908354794038",
+  "price": 15
+ },
+ "32": {
+  "file": "gift_5821384757304362229.tgs",
+  "size": 23864,
+  "name": "Witch Hat",
+  "telegram_gift_id": "5821384757304362229",
+  "price": 15
+ },
+ "33": {
+  "file": "gift_5825480571261813595.tgs",
+  "size": 11750,
+  "name": "Evil Eye",
+  "telegram_gift_id": "5825480571261813595",
+  "price": 15
+ },
+ "34": {
+  "file": "gift_5825801628657124140.tgs",
+  "size": 43081,
+  "name": "Hex Pot",
+  "telegram_gift_id": "5825801628657124140",
+  "price": 15
+ },
+ "35": {
+  "file": "gift_5825895989088617224.tgs",
+  "size": 6607,
+  "name": "Hypno Lollipop",
+  "telegram_gift_id": "5825895989088617224",
+  "price": 25
+ },
+ "36": {
+  "file": "gift_5830323722413671504.tgs",
+  "size": 45951,
+  "name": "Red Star",
+  "telegram_gift_id": "5830323722413671504",
+  "price": 100
+ },
+ "37": {
+  "file": "gift_5830340739074097859.tgs",
+  "size": 45220,
+  "name": "Victory Medal",
+  "telegram_gift_id": "5830340739074097859",
+  "price": 300
+ },
+ "38": {
+  "file": "gift_5832279504491381684.tgs",
+  "size": 12041,
+  "name": "Resistance Dog",
+  "telegram_gift_id": "5832279504491381684",
+  "price": 5000
+ },
+ "39": {
+  "file": "gift_5832325860073407546.tgs",
+  "size": 54349,
+  "name": "Dove of Peace",
+  "telegram_gift_id": "5832325860073407546",
+  "price": 150
+ },
+ "40": {
+  "file": "gift_5832371318007268701.tgs",
+  "size": 50982,
+  "name": "Coconut Cocktail",
+  "telegram_gift_id": "5832371318007268701",
+  "price": 150
+ },
+ "41": {
+  "file": "gift_5832497899283415733.tgs",
+  "size": 26675,
+  "name": "Surge Board",
+  "telegram_gift_id": "5832497899283415733",
+  "price": 2500
+ },
+ "42": {
+  "file": "gift_5832644211639321671.tgs",
+  "size": 26216,
+  "name": "Pool Float",
+  "telegram_gift_id": "5832644211639321671",
+  "price": 300
+ },
+ "43": {
+  "file": "gift_5834651202612102354.tgs",
+  "size": 38652,
+  "name": "Durov's Glasses",
+  "telegram_gift_id": "5834651202612102354",
+  "price": 30000
+ },
+ "44": {
+  "file": "gift_5834918435477259676.tgs",
+  "size": 45483,
+  "name": "Sandcastle",
+  "telegram_gift_id": "5834918435477259676",
+  "price": 500
+ },
+ "45": {
+  "file": "gift_5836780359634649414.tgs",
+  "size": 38148,
+  "name": "Voodoo Doll",
+  "telegram_gift_id": "5836780359634649414",
+  "price": 15
+ },
+ "46": {
+  "file": "gift_5837059369300132790.tgs",
+  "size": 21216,
+  "name": "Scared Cat",
+  "telegram_gift_id": "5837059369300132790",
+  "price": 25
+ },
+ "47": {
+  "file": "gift_5837063436634161765.tgs",
+  "size": 22519,
+  "name": "Flying Broom",
+  "telegram_gift_id": "5837063436634161765",
+  "price": 15
+ },
+ "48": {
+  "file": "gift_5839038009193792264.tgs",
+  "size": 28325,
+  "name": "Skull Flower",
+  "telegram_gift_id": "5839038009193792264",
+  "price": 25
+ },
+ "49": {
+  "file": "gift_5839094187366024301.tgs",
+  "size": 26416,
+  "name": "Khabib's Papakha",
+  "telegram_gift_id": "5839094187366024301",
+  "price": 2900
+ },
+ "50": {
+  "file": "gift_5841336413697606412.tgs",
+  "size": 31490,
+  "name": "Crystal Ball",
+  "telegram_gift_id": "5841336413697606412",
+  "price": 15
+ },
+ "51": {
+  "file": "gift_5841391256135008713.tgs",
+  "size": 14763,
+  "name": "Trapped Heart",
+  "telegram_gift_id": "5841391256135008713",
+  "price": 25
+ },
+ "52": {
+  "file": "gift_5841632504448025405.tgs",
+  "size": 18644,
+  "name": "Mad Pumpkin",
+  "telegram_gift_id": "5841632504448025405",
+  "price": 25
+ },
+ "53": {
+  "file": "gift_5841689550203650524.tgs",
+  "size": 21301,
+  "name": "Sharp Tongue",
+  "telegram_gift_id": "5841689550203650524",
+  "price": 50
+ },
+ "54": {
+  "file": "gift_5843762284240831056.tgs",
+  "size": 25875,
+  "name": "Ion Gem",
+  "telegram_gift_id": "5843762284240831056",
+  "price": 100
+ },
+ "55": {
+  "file": "gift_5845776576658015084.tgs",
+  "size": 18834,
+  "name": "Kissed Frog",
+  "telegram_gift_id": "5845776576658015084",
+  "price": 15
+ },
+ "56": {
+  "file": "gift_5846192273657692751.tgs",
+  "size": 30535,
+  "name": "Electric Skull",
+  "telegram_gift_id": "5846192273657692751",
+  "price": 25
+ },
+ "57": {
+  "file": "gift_5846226946928673709.tgs",
+  "size": 50925,
+  "name": "Magic Potion",
+  "telegram_gift_id": "5846226946928673709",
+  "price": 50
+ },
+ "58": {
+  "file": "gift_5856973938650776169.tgs",
+  "size": 28242,
+  "name": "Record Player",
+  "telegram_gift_id": "5856973938650776169",
+  "price": 50
+ },
+ "59": {
+  "file": "gift_5857140566201991735.tgs",
+  "size": 19940,
+  "name": "Vintage Cigar",
+  "telegram_gift_id": "5857140566201991735",
+  "price": 100
+ },
+ "60": {
+  "file": "gift_5859442703032386168.tgs",
+  "size": 26207,
+  "name": "Gem Signet",
+  "telegram_gift_id": "5859442703032386168",
+  "price": 500
+ },
+ "61": {
+  "file": "gift_5868220813026526561.tgs",
+  "size": 13485,
+  "name": "Toy Bear",
+  "telegram_gift_id": "5868220813026526561",
+  "price": 500
+ },
+ "62": {
+  "file": "gift_5868348541058942091.tgs",
+  "size": 16628,
+  "name": "Love Potion",
+  "telegram_gift_id": "5868348541058942091",
+  "price": 1000
+ },
+ "63": {
+  "file": "gift_5868455043362980631.tgs",
+  "size": 54431,
+  "name": "Heart Locket",
+  "telegram_gift_id": "5868455043362980631",
+  "price": 10000
+ },
+ "64": {
+  "file": "gift_5868503709637411929.tgs",
+  "size": 29571,
+  "name": "Diamond Ring",
+  "telegram_gift_id": "5868503709637411929",
+  "price": 1000
+ },
+ "65": {
+  "file": "gift_5868561433997870501.tgs",
+  "size": 26395,
+  "name": "Cupid Charm",
+  "telegram_gift_id": "5868561433997870501",
+  "price": 500
+ },
+ "66": {
+  "file": "gift_5868595669182186720.tgs",
+  "size": 16157,
+  "name": "Valentine Box",
+  "telegram_gift_id": "5868595669182186720",
+  "price": 400
+ },
+ "67": {
+  "file": "gift_5868659926187901653.tgs",
+  "size": 27075,
+  "name": "Loot Bag",
+  "telegram_gift_id": "5868659926187901653",
+  "price": 2500
+ },
+ "68": {
+  "file": "gift_5870661333703197240.tgs",
+  "size": 30422,
+  "name": "Bonded Ring",
+  "telegram_gift_id": "5870661333703197240",
+  "price": 5000
+ },
+ "69": {
+  "file": "gift_5870720080265871962.tgs",
+  "size": 18606,
+  "name": "Nail Bracelet",
+  "telegram_gift_id": "5870720080265871962",
+  "price": 10000
+ },
+ "70": {
+  "file": "gift_5870784783948186838.tgs",
+  "size": 18098,
+  "name": "Restless Jar",
+  "telegram_gift_id": "5870784783948186838",
+  "price": 200
+ },
+ "71": {
+  "file": "gift_5870862540036113469.tgs",
+  "size": 37645,
+  "name": "Joyful Bundle",
+  "telegram_gift_id": "5870862540036113469",
+  "price": 300
+ },
+ "72": {
+  "file": "gift_5870947077877400011.tgs",
+  "size": 34021,
+  "name": "Sky Stiletto",
+  "telegram_gift_id": "5870947077877400011",
+  "price": 300
+ },
+ "73": {
+  "file": "gift_5870972044522291836.tgs",
+  "size": 6855,
+  "name": "Input Key",
+  "telegram_gift_id": "5870972044522291836",
+  "price": 200
+ },
+ "74": {
+  "file": "gift_5871002671934079382.tgs",
+  "size": 48691,
+  "name": "Lush Bouquet",
+  "telegram_gift_id": "5871002671934079382",
+  "price": 250
+ },
+ "75": {
+  "file": "gift_5872744075014177223.tgs",
+  "size": 29166,
+  "name": "Lucky Locket",
+  "telegram_gift_id": "5872744075014177223",
+  "price": 500
+ },
+ "76": {
+  "file": "gift_5879737836550226478.tgs",
+  "size": 28193,
+  "name": "Mini Oscar",
+  "telegram_gift_id": "5879737836550226478",
+  "price": 500
+ },
+ "77": {
+  "file": "gift_5882125812596999035.tgs",
+  "size": 24009,
+  "name": "Eternal Rose",
+  "telegram_gift_id": "5882125812596999035",
+  "price": 100
+ },
+ "78": {
+  "file": "gift_5882129648002794519.tgs",
+  "size": 39768,
+  "name": "Fine Pen",
+  "telegram_gift_id": "5882129648002794519",
+  "price": 2500
+ },
+ "79": {
+  "file": "gift_5882252952218894938.tgs",
+  "size": 25499,
+  "name": "Berry Box",
+  "telegram_gift_id": "5882252952218894938",
+  "price": 50
+ },
+ "80": {
+  "file": "gift_5882260270843168924.tgs",
+  "size": 33484,
+  "name": "UFC Strike",
+  "telegram_gift_id": "5882260270843168924",
+  "price": 250
+ },
+ "81": {
+  "file": "gift_5884080014126745057.tgs",
+  "size": 58258,
+  "name": "Briefcase",
+  "telegram_gift_id": "5884080014126745057",
+  "price": 5000
+ },
+ "82": {
+  "file": "gift_5886387158889005864.tgs",
+  "size": 41594,
+  "name": "Timeless Book",
+  "telegram_gift_id": "5886387158889005864",
+  "price": 1000
+ },
+ "83": {
+  "file": "gift_5886756255493523118.tgs",
+  "size": 36577,
+  "name": "Mood Pack",
+  "telegram_gift_id": "5886756255493523118",
+  "price": 500
+ },
+ "84": {
+  "file": "gift_5895328365971244193.tgs",
+  "size": 30613,
+  "name": "Heroic Helmet",
+  "telegram_gift_id": "5895328365971244193",
+  "price": 5000
+ },
+ "85": {
+  "file": "gift_5895518353849582541.tgs",
+  "size": 43175,
+  "name": "Mighty Arm",
+  "telegram_gift_id": "5895518353849582541",
+  "price": 10000
+ },
+ "86": {
+  "file": "gift_5895544372761461960.tgs",
+  "size": 11250,
+  "name": "Bow Tie",
+  "telegram_gift_id": "5895544372761461960",
+  "price": 300
+ },
+ "87": {
+  "file": "gift_5895603153683874485.tgs",
+  "size": 23619,
+  "name": "Fresh Sock",
+  "telegram_gift_id": "5895603153683874485",
+  "price": 100
+ },
+ "88": {
+  "file": "gift_5897581235231785485.tgs",
+  "size": 12879,
+  "name": "Light Sword",
+  "telegram_gift_id": "5897581235231785485",
+  "price": 200
+ },
+ "89": {
+  "file": "gift_5897607679345427347.tgs",
+  "size": 58669,
+  "name": "Ice Cream Sundae",
+  "telegram_gift_id": "5897607679345427347",
+  "price": 150
+ },
+ "90": {
+  "file": "gift_5898012527257715797.tgs",
+  "size": 60972,
+  "name": "Vice Cream",
+  "telegram_gift_id": "5898012527257715797",
+  "price": 75
+ },
+ "91": {
+  "file": "gift_5900177027566142759.tgs",
+  "size": 59226,
+  "name": "Ice Cream",
+  "telegram_gift_id": "5900177027566142759",
+  "price": 100
+ },
+ "92": {
+  "file": "gift_5902339509239940491.tgs",
+  "size": 32618,
+  "name": "Bling Binky",
+  "telegram_gift_id": "5902339509239940491",
+  "price": 5000
+ },
+ "93": {
+  "file": "gift_5913351908466098791.tgs",
+  "size": 36100,
+  "name": "Mirage Lamp",
+  "telegram_gift_id": "5913351908466098791",
+  "price": 100
+ },
+ "94": {
+  "file": "gift_5913442287462908725.tgs",
+  "size": 27394,
+  "name": "Spiced Wine",
+  "telegram_gift_id": "5913442287462908725",
+  "price": 15
+ },
+ "95": {
+  "file": "gift_5913517067138499193.tgs",
+  "size": 18429,
+  "name": "Perfume Bottle",
+  "telegram_gift_id": "5913517067138499193",
+  "price": 500
+ },
+ "96": {
+  "file": "gift_5915502858152706668.tgs",
+  "size": 53045,
+  "name": "Jelly Bunny",
+  "telegram_gift_id": "5915502858152706668",
+  "price": 25
+ },
+ "97": {
+  "file": "gift_5915521180483191380.tgs",
+  "size": 21731,
+  "name": "Durov's Cap",
+  "telegram_gift_id": "5915521180483191380",
+  "price": 1000
+ },
+ "98": {
+  "file": "gift_5915550639663874519.tgs",
+  "size": 16221,
+  "name": "Love Candle",
+  "telegram_gift_id": "5915550639663874519",
+  "price": 100
+ },
+ "99": {
+  "file": "gift_5915733223018594841.tgs",
+  "size": 13656,
+  "name": "Hanging Star",
+  "telegram_gift_id": "5915733223018594841",
+  "price": 50
+ },
+ "100": {
+  "file": "gift_5933543975653737112.tgs",
+  "size": 55807,
+  "name": "Whip Cupcake",
+  "telegram_gift_id": "5933543975653737112",
+  "price": 50
+ },
+ "101": {
+  "file": "gift_5933629604416717361.tgs",
+  "size": 14432,
+  "name": "Astral Shard",
+  "telegram_gift_id": "5933629604416717361",
+  "price": 500
+ },
+ "102": {
+  "file": "gift_5933671725160989227.tgs",
+  "size": 20925,
+  "name": "Precious Peach",
+  "telegram_gift_id": "5933671725160989227",
+  "price": 1000
+ },
+ "103": {
+  "file": "gift_5933737850477478635.tgs",
+  "size": 46798,
+  "name": "Pretty Posy",
+  "telegram_gift_id": "5933737850477478635",
+  "price": 150
+ },
+ "104": {
+  "file": "gift_5933770397739647689.tgs",
+  "size": 61149,
+  "name": "Rose Letter",
+  "telegram_gift_id": "5933770397739647689",
+  "price": 200
+ },
+ "105": {
+  "file": "gift_5933793770951673155.tgs",
+  "size": 34375,
+  "name": "Neko Helmet",
+  "telegram_gift_id": "5933793770951673155",
+  "price": 2500
+ },
+ "106": {
+  "file": "gift_5933937398953018107.tgs",
+  "size": 15185,
+  "name": "Ionic Dryer",
+  "telegram_gift_id": "5933937398953018107",
+  "price": 1000
+ },
+ "107": {
+  "file": "gift_5935877878062253519.tgs",
+  "size": 21315,
+  "name": "Mousse Cake",
+  "telegram_gift_id": "5935877878062253519",
+  "price": 100
+ },
+ "108": {
+  "file": "gift_5935936766358847989.tgs",
+  "size": 18167,
+  "name": "Bunny Muffin",
+  "telegram_gift_id": "5935936766358847989",
+  "price": 50
+ },
+ "109": {
+  "file": "gift_5936013938331222567.tgs",
+  "size": 14800,
+  "name": "Plush Pepe",
+  "telegram_gift_id": "5936013938331222567",
+  "price": 2000
+ },
+ "110": {
+  "file": "gift_5936017773737018241.tgs",
+  "size": 13969,
+  "name": "Star Notepad",
+  "telegram_gift_id": "5936017773737018241",
+  "price": 25
+ },
+ "111": {
+  "file": "gift_5936043693864651359.tgs",
+  "size": 19538,
+  "name": "Swiss Watch",
+  "telegram_gift_id": "5936043693864651359",
+  "price": 100
+ },
+ "112": {
+  "file": "gift_5936085638515261992.tgs",
+  "size": 32641,
+  "name": "Signet Ring",
+  "telegram_gift_id": "5936085638515261992",
+  "price": 150
+ },
+ "113": {
+  "file": "gift_5956308547863052791.tgs",
+  "size": 37945,
+  "name": "Hoarse Horse",
+  "telegram_gift_id": "5956308547863052791",
+  "price": 500
+ },
+ "114": {
+  "file": "gift_5960747083030856414.tgs",
+  "size": 65276,
+  "name": "Clover Pin",
+  "telegram_gift_id": "5960747083030856414",
+  "price": 100
+ },
+ "115": {
+  "file": "gift_5963238670868677492.tgs",
+  "size": 41951,
+  "name": "Money Pot",
+  "telegram_gift_id": "5963238670868677492",
+  "price": 250
+ },
+ "116": {
+  "file": "gift_5974210632977745012.tgs",
+  "size": 40283,
+  "name": "Sailor Bear",
+  "telegram_gift_id": "5974210632977745012",
+  "price": 50
+ },
+ "117": {
+  "file": "gift_5980789805615678057.tgs",
+  "size": 38062,
+  "name": "Snow Mitten",
+  "telegram_gift_id": "5980789805615678057",
+  "price": 100
+ },
+ "118": {
+  "file": "gift_5981026247860290310.tgs",
+  "size": 34233,
+  "name": "Sleigh Bell",
+  "telegram_gift_id": "5981026247860290310",
+  "price": 200
+ },
+ "119": {
+  "file": "gift_5981132629905245483.tgs",
+  "size": 33475,
+  "name": "Snow Globe",
+  "telegram_gift_id": "5981132629905245483",
+  "price": 75
+ },
+ "120": {
+  "file": "gift_5983471780763796287.tgs",
+  "size": 64618,
+  "name": "Santa Hat",
+  "telegram_gift_id": "5983471780763796287",
+  "price": 50
+ },
+ "121": {
+  "file": "gift_5983484377902875708.tgs",
+  "size": 29309,
+  "name": "Ginger Cookie",
+  "telegram_gift_id": "5983484377902875708",
+  "price": 15
+ },
+ "122": {
+  "file": "gift_5998981470310368313.tgs",
+  "size": 42092,
+  "name": "Moon Pendant",
+  "telegram_gift_id": "5998981470310368313",
+  "price": 100
+ },
+ "123": {
+  "file": "gift_5999116401002939514.tgs",
+  "size": 13636,
+  "name": "Rare Bird",
+  "telegram_gift_id": "5999116401002939514",
+  "price": 5000
+ },
+ "124": {
+  "file": "gift_5999277561060787166.tgs",
+  "size": 64301,
+  "name": "Chill Flame",
+  "telegram_gift_id": "5999277561060787166",
+  "price": 150
+ },
+ "125": {
+  "file": "gift_5999298447486747746.tgs",
+  "size": 36974,
+  "name": "Liberty Figure",
+  "telegram_gift_id": "5999298447486747746",
+  "price": 250
+ },
+ "126": {
+  "file": "gift_6001229799790478558.tgs",
+  "size": 36136,
+  "name": "Sneakers",
+  "telegram_gift_id": "6001229799790478558",
+  "price": 10000
+ },
+ "127": {
+  "file": "gift_6001425315291727333.tgs",
+  "size": 50985,
+  "name": "Black Shirt",
+  "telegram_gift_id": "6001425315291727333",
+  "price": 10000
+ },
+ "128": {
+  "file": "gift_6001473264306619020.tgs",
+  "size": 35963,
+  "name": "Jingle Bell",
+  "telegram_gift_id": "6001473264306619020",
+  "price": 25
+ },
+ "129": {
+  "file": "gift_6001538689543439169.tgs",
+  "size": 31806,
+  "name": "Cookie Heart",
+  "telegram_gift_id": "6001538689543439169",
+  "price": 15
+ },
+ "130": {
+  "file": "gift_6003373314888696650.tgs",
+  "size": 53729,
+  "name": "Candy Cane",
+  "telegram_gift_id": "6003373314888696650",
+  "price": 10
+ },
+ "131": {
+  "file": "gift_6003456431095808759.tgs",
+  "size": 46565,
+  "name": "Faith Amulet",
+  "telegram_gift_id": "6003456431095808759",
+  "price": 100
+ },
+ "132": {
+  "file": "gift_6003477390536213997.tgs",
+  "size": 64787,
+  "name": "Collectible Figure",
+  "telegram_gift_id": "6003477390536213997",
+  "price": 41000
+ },
+ "133": {
+  "file": "gift_6003643167683903930.tgs",
+  "size": 35862,
+  "name": "Party Sparkler",
+  "telegram_gift_id": "6003643167683903930",
+  "price": 15
+ },
+ "134": {
+  "file": "gift_6003735372041814769.tgs",
+  "size": 46064,
+  "name": "Holiday Drink",
+  "telegram_gift_id": "6003735372041814769",
+  "price": 25
+ },
+ "135": {
+  "file": "gift_6003767644426076664.tgs",
+  "size": 48548,
+  "name": "Xmas Stocking",
+  "telegram_gift_id": "6003767644426076664",
+  "price": 10
+ },
+ "136": {
+  "file": "gift_6005564615793050414.tgs",
+  "size": 28643,
+  "name": "Instant Ramen",
+  "telegram_gift_id": "6005564615793050414",
+  "price": 50
+ },
+ "137": {
+  "file": "gift_6005659564635063386.tgs",
+  "size": 59012,
+  "name": "Jack-in-the-Box",
+  "telegram_gift_id": "6005659564635063386",
+  "price": 300
+ },
+ "138": {
+  "file": "gift_6005797617768858105.tgs",
+  "size": 37019,
+  "name": "Artisan Brick",
+  "telegram_gift_id": "6005797617768858105",
+  "price": 5000
+ },
+ "139": {
+  "file": "gift_6005880141270483700.tgs",
+  "size": 30040,
+  "name": "Jolly Chimp",
+  "telegram_gift_id": "6005880141270483700",
+  "price": 200
+ },
+ "140": {
+  "file": "gift_6006064678835323371.tgs",
+  "size": 45712,
+  "name": "Happy Brownie",
+  "telegram_gift_id": "6006064678835323371",
+  "price": 100
+ },
+ "141": {
+  "file": "gift_6012435906336654262.tgs",
+  "size": 35686,
+  "name": "Snoop Cigar",
+  "telegram_gift_id": "6012435906336654262",
+  "price": 1000
+ },
+ "142": {
+  "file": "gift_6012607142387778152.tgs",
+  "size": 59820,
+  "name": "Swag Bag",
+  "telegram_gift_id": "6012607142387778152",
+  "price": 500
+ },
+ "143": {
+  "file": "gift_6014591077976114307.tgs",
+  "size": 65364,
+  "name": "Snoop Dogg",
+  "telegram_gift_id": "6014591077976114307",
+  "price": 200
+ },
+ "144": {
+  "file": "gift_6014675319464657779.tgs",
+  "size": 34790,
+  "name": "Low Rider",
+  "telegram_gift_id": "6014675319464657779",
+  "price": 5000
+ },
+ "145": {
+  "file": "gift_6014697240977737490.tgs",
+  "size": 61085,
+  "name": "Westside Sign",
+  "telegram_gift_id": "6014697240977737490",
+  "price": 10000
+ },
+ "146": {
+  "file": "gift_6023679164349940429.tgs",
+  "size": 56814,
+  "name": "Snake Box",
+  "telegram_gift_id": "6023679164349940429",
+  "price": 25
+ },
+ "147": {
+  "file": "gift_6023752243218481939.tgs",
+  "size": 13892,
+  "name": "Tama Gadget",
+  "telegram_gift_id": "6023752243218481939",
+  "price": 50
+ },
+ "148": {
+  "file": "gift_6023917088358269866.tgs",
+  "size": 33336,
+  "name": "Pet Snake",
+  "telegram_gift_id": "6023917088358269866",
+  "price": 25
+ },
+ "149": {
+  "file": "gift_6028283532500009446.tgs",
+  "size": 47718,
+  "name": "Big Year",
+  "telegram_gift_id": "6028283532500009446",
+  "price": 50
+ },
+ "150": {
+  "file": "gift_6028426950047957932.tgs",
+  "size": 63485,
+  "name": "Lunar Snake",
+  "telegram_gift_id": "6028426950047957932",
+  "price": 25
+ },
+ "151": {
+  "file": "gift_6042113507581755979.tgs",
+  "size": 38897,
+  "name": "Stellar Rocket",
+  "telegram_gift_id": "6042113507581755979",
+  "price": 200
+ },
+ "152": {
+  "file": "gift_6046499901846586791.tgs",
+  "size": 40816,
+  "name": "Intelligence Cup",
+  "telegram_gift_id": "6046499901846586791",
+  "price": 20000
+ },
+ "153": {
+  "file": "gift_6050827940390765935.tgs",
+  "size": 31135,
+  "name": "Algorithm Cup",
+  "telegram_gift_id": "6050827940390765935",
+  "price": 20000
+ }
+}

@@ -1,0 +1,2 @@
+import{tk as e,zC as t}from"./index-CTHHOb2i.js";function n(n,r){let i=t(n);e(()=>{if(typeof r!=`number`)return;let e=setTimeout(()=>i(),r);return()=>clearTimeout(e)},[r])}export{n as t};
+//# sourceMappingURL=useTimeout-CN2_ZM7z.js.map

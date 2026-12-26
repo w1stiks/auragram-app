@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>MicroDrop — Кейсы, Игры и NFT-подарки AuraGram</title>
+  <link rel="stylesheet" href="./styles.css?v=10" />
+</head>
+<body>
+  <div class="md-snow-layer" id="md-snow-layer" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="md-header">
+    <div class="md-logo">
+      <div class="md-logo-drop">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+          <path d="M12 2C12 2 5 10.2 5 15a7 7 0 0 0 14 0C19 10.2 12 2 12 2Z" fill="url(#mdg)"/>
+          <circle cx="12" cy="15.5" r="2.6" fill="#13111c"/>
+          <defs>
+            <linearGradient id="mdg" x1="5" y1="2" x2="19" y2="22" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#a29bfe"/>
+              <stop offset="1" stop-color="#6c5ce7"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <span>MICRO DROP</span>
+    </div>
+    <div class="md-header-right">
+      <button class="md-balance-pill" id="btn-topup-header" title="Баланс звёзд AuraGram">
+        <span class="md-star-icon">★</span>
+        <span id="hdr-balance">0</span>
+        <span class="md-plus">+</span>
+      </button>
+      <button class="md-icon-btn" id="btn-snow" title="Переключить снег">❄</button>
+      <button class="md-avatar-btn" id="btn-header-profile">
+        <span id="hdr-avatar">M</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="md-main">
+    <!-- TAB 1: CASES -->
+    <section class="md-tab active" id="tab-cases">
+      <div class="md-battle-banner" id="banner-battles">
+        <div class="md-battle-banner-text">
+          <h2>Кейс батлы</h2>
+          <p><span class="md-dot-green"></span> <span id="battle-online-count">2</span> играют сейчас</p>
+        </div>
+        <div class="md-battle-banner-art">
+          <div class="tgs-wrap tgs-sz-sm loaded"><img class="gift-preview-img" src="./gifts_preview/gift_5868659926187901653.webp" width="160" height="160" decoding="async" alt="" /></div>
+          <span class="md-vs-badge">VS</span>
+          <div class="tgs-wrap tgs-sz-sm nft-dark-swan loaded"><img class="gift-preview-img" src="./gifts_preview/dark_swan.webp" width="160" height="160" decoding="async" alt="" /></div>
+        </div>
+      </div>
+
+      <!-- FREE CASE GREEN BANNER -->
+      <div class="md-free-banner" id="banner-free-case">
+        <div class="md-free-left">
+          <span class="md-free-badge">за подписку на Live</span>
+          <h3>Фри кейс</h3>
+          <p>Каждый день бесплатно, до <strong>★ 1 000</strong></p>
+        </div>
+        <div class="md-free-right">
+          <div class="tgs-wrap tgs-sz-sm loaded"><img class="gift-preview-img" src="./gifts_preview/gift_5868503709637411929.webp" width="160" height="160" decoding="async" alt="" /></div>
+          <button class="md-free-btn" id="btn-open-free-case">Открыть бесплатно</button>
+        </div>
+      </div>
+
+      <div class="md-live-row">
+        <div class="md-live-tag">
+          <span class="md-dot-green"></span>
+          <span>LIVE</span>
+        </div>
+        <div class="md-live-track" id="live-track"></div>
+      </div>
+
+      <div class="md-filters">
+        <button class="md-filter-pill active" data-filter="all">Все</button>
+        <button class="md-filter-pill" data-filter="cheap">Дешёвые</button>
+        <button class="md-filter-pill" data-filter="expensive">Дорогие</button>
+      </div>
+
+      <h3 class="md-section-title">Тематические кейсы</h3>
+      <div class="md-cases-grid" id="cases-grid"></div>
+    </section>
+
+    <!-- TAB 2: GAMES + UPGRADER 2.0 -->
+    <section class="md-tab" id="tab-games">
+      <div class="md-games-head">
+        <h2 class="md-page-title" style="margin:0">Игры</h2>
+        <button class="md-pill-btn" id="btn-open-upgrader">🎯 Апгрейд 2.0</button>
+      </div>
+
+      <!-- FEATURED UPGRADER 2.0 CARD -->
+      <div class="md-upgrader-card" id="upgrader-inline-card">
+        <div class="md-up-top-bar">
+          <div>
+            <h3 style="margin:0;font-size:17px">Апгрейд подарков</h3>
+            <div class="md-muted md-small">Ставь звёзды и до 6 подарков сразу</div>
+          </div>
+          <button class="md-fast-btn" id="btn-up-fast">⚡ Быстро</button>
+        </div>
+
+        <div class="md-up-wheel-row">
+          <div class="md-up-metric">
+            <strong id="up-chance-val">0%</strong>
+            <span>шанс</span>
+          </div>
+          <div class="md-up-wheel-box">
+            <div class="md-up-arrow">▼</div>
+            <svg viewBox="0 0 180 180" width="164" height="164" class="md-up-svg">
+              <circle cx="90" cy="90" r="74" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="14" />
+              <circle id="up-arc" cx="90" cy="90" r="74" fill="none" stroke="#6c5ce7" stroke-width="14"
+                      stroke-linecap="round" stroke-dasharray="0 465" transform="rotate(-90 90 90)" />
+              <g id="up-needle-g" transform="rotate(0 90 90)">
+                <line x1="90" y1="90" x2="90" y2="22" stroke="#ffd32a" stroke-width="3.5" stroke-linecap="round" />
+                <circle cx="90" cy="90" r="7" fill="#ffd32a" />
+              </g>
+            </svg>
+            <div class="md-up-center-label" id="up-center-lbl">Выбери</div>
+          </div>
+          <div class="md-up-metric">
+            <strong id="up-mult-val">×0</strong>
+            <span>множитель</span>
+          </div>
+        </div>
+
+        <div class="md-up-slots">
+          <button class="md-up-slot" id="btn-up-stake">
+            <span class="up-pick-label">Ставка</span>
+            <div id="up-stake-visual" class="md-up-slot-vis">
+              <span class="md-up-plus">+</span>
+            </div>
+            <span class="up-pick-name" id="up-stake-name">Звёзды / Подарки</span>
+            <span class="up-pick-price" id="up-stake-price">★ 0</span>
+          </button>
+          <div class="md-up-arrow-mid">→</div>
+          <button class="md-up-slot" id="btn-up-target">
+            <span class="up-pick-label">Получу</span>
+            <div id="up-target-visual" class="md-up-slot-vis">
+              <div class="tgs-wrap tgs-sz-md loaded"><img class="gift-preview-img" src="./gifts_preview/gift_5915733223018594841.webp" width="160" height="160" decoding="async" alt="" /></div>
+            </div>
+            <span class="up-pick-name" id="up-target-name">Выбрать цель</span>
+            <span class="up-pick-price" id="up-target-price">★ 0</span>
+          </button>
+        </div>
+
+        <div class="md-up-mults" id="up-quick-mults">
+          <button class="md-mult-pill" data-mult="1.5">×1,5</button>
+          <button class="md-mult-pill" data-mult="2">×2</button>
+          <button class="md-mult-pill" data-mult="3">×3</button>
+          <button class="md-mult-pill" data-mult="5">×5</button>
+          <button class="md-mult-pill" data-mult="10">×10</button>
+        </div>
+
+        <button class="md-btn md-btn-primary md-btn-full" id="btn-up-go" disabled>Апгрейднуть</button>
+        <div id="up-result-box" style="margin-top:10px"></div>
+      </div>
+
+      <h3 class="md-section-title" style="margin-top:16px">Мини-игры</h3>
+      <div class="md-mini-games-grid">
+        <button class="md-mg-card mg-dice" data-open-game="dice">
+          <span class="md-mg-badge">×5,76</span>
+          <div class="md-mg-art" aria-hidden="true">
+            <svg viewBox="0 0 120 72" width="120" height="72" fill="none">
+              <defs>
+                <linearGradient id="gDiceTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6ef2a8"/><stop offset="100%" stop-color="#19a85d"/></linearGradient>
+                <linearGradient id="gDiceSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#15844a"/><stop offset="100%" stop-color="#0b4628"/></linearGradient>
+              </defs>
+              <circle cx="60" cy="36" r="32" fill="rgba(46,213,115,0.16)"/>
+              <g transform="translate(32,10) rotate(-6 28 26)">
+                <rect x="4" y="4" width="46" height="46" rx="11" fill="url(#gDiceTop)" stroke="#a7ffcf" stroke-width="1.8"/>
+                <path d="M44 10 L54 16 L54 48 C54 53 50 56 44 56 L14 56 L8 50 L44 50 C48 50 50 47 50 44 Z" fill="url(#gDiceSide)" opacity="0.65"/>
+                <circle cx="16" cy="16" r="3.6" fill="#08301b"/>
+                <circle cx="38" cy="16" r="3.6" fill="#08301b"/>
+                <circle cx="27" cy="27" r="4" fill="#ffd32a"/>
+                <circle cx="16" cy="38" r="3.6" fill="#08301b"/>
+                <circle cx="38" cy="38" r="3.6" fill="#08301b"/>
+              </g>
+            </svg>
+          </div>
+          <div class="md-mg-meta">
+            <strong>Кубик</strong>
+            <span>Угадай число 1–6</span>
+          </div>
+        </button>
+
+        <button class="md-mg-card mg-durak" data-open-game="durak">
+          <span class="md-mg-badge">×1,9</span>
+          <div class="md-mg-art" aria-hidden="true">
+            <svg viewBox="0 0 120 72" width="120" height="72" fill="none">
+              <circle cx="60" cy="38" r="32" fill="rgba(255,107,129,0.16)"/>
+              <g transform="translate(26,12) rotate(-14 18 24)">
+                <rect width="34" height="48" rx="6" fill="#2d1a3e" stroke="#a29bfe" stroke-width="1.4"/>
+                <rect x="4" y="4" width="26" height="40" rx="3" fill="none" stroke="rgba(162,155,254,0.45)" stroke-dasharray="3 2"/>
+              </g>
+              <g transform="translate(43,8) rotate(-2 18 24)">
+                <rect width="36" height="50" rx="7" fill="#fff" stroke="#ffd32a" stroke-width="1.6"/>
+                <text x="6" y="16" fill="#e84118" font-size="12" font-weight="900" font-family="sans-serif">A</text>
+                <path d="M18 35 C18 35 10 29 10 24 C10 21 12.5 19 15 19 C16.6 19 17.5 20 18 21 C18.5 20 19.4 19 21 19 C23.5 19 26 21 26 24 C26 29 18 35 18 35Z" fill="#e84118"/>
+              </g>
+              <g transform="translate(61,13) rotate(13 18 24)">
+                <rect width="34" height="48" rx="6" fill="#f7f5ff" stroke="rgba(255,255,255,0.8)" stroke-width="1.2"/>
+                <text x="6" y="15" fill="#1b1830" font-size="11" font-weight="900" font-family="sans-serif">K</text>
+                <path d="M17 20 L23 30 L17 36 L11 30 Z" fill="#1b1830"/>
+              </g>
+            </svg>
+          </div>
+          <div class="md-mg-meta">
+            <strong>Дурак</strong>
+            <span>Подкидной / Переводной</span>
+          </div>
+        </button>
+
+        <button class="md-mg-card mg-bj" data-open-game="blackjack">
+          <span class="md-mg-badge">21</span>
+          <div class="md-mg-art" aria-hidden="true">
+            <svg viewBox="0 0 120 72" width="120" height="72" fill="none">
+              <ellipse cx="60" cy="58" rx="50" ry="18" fill="rgba(20,120,76,0.55)" stroke="rgba(255,211,42,0.45)" stroke-width="1.4"/>
+              <g transform="translate(30,9) rotate(-10 17 24)">
+                <rect width="35" height="49" rx="6" fill="#fff" stroke="#dfe6e9" stroke-width="1.2"/>
+                <text x="6" y="15" fill="#161425" font-size="12" font-weight="900" font-family="sans-serif">A</text>
+                <path d="M17.5 19 C17.5 19 25 26 25 31 C25 34 22.5 35.5 20.5 34.5 C19.5 34 18.8 33.2 18.5 32.5 L20 38 L15 38 L16.5 32.5 C16.2 33.2 15.5 34 14.5 34.5 C12.5 35.5 10 34 10 31 C10 26 17.5 19 17.5 19Z" fill="#161425"/>
+              </g>
+              <g transform="translate(55,11) rotate(10 17 24)">
+                <rect width="35" height="49" rx="6" fill="#fff" stroke="#ffd32a" stroke-width="1.5"/>
+                <text x="6" y="15" fill="#e84118" font-size="12" font-weight="900" font-family="sans-serif">K</text>
+                <polygon points="17.5,20 25,29 17.5,38 10,29" fill="#e84118"/>
+              </g>
+              <circle cx="96" cy="52" r="9" fill="#ffd32a" stroke="#fff" stroke-width="2" stroke-dasharray="3 2"/>
+              <circle cx="96" cy="52" r="4.5" fill="#b37800"/>
+            </svg>
+          </div>
+          <div class="md-mg-meta">
+            <strong>Блэкджек</strong>
+            <span>Набери 21 против дилера</span>
+          </div>
+        </button>
+
+        <button class="md-mg-card mg-mines" data-open-game="mines">
+          <span class="md-mg-badge">до ×80,6</span>
+          <div class="md-mg-art" aria-hidden="true">
+            <svg viewBox="0 0 120 72" width="120" height="72" fill="none">
+              <defs>
+                <linearGradient id="gGem" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7ef9ff"/><stop offset="100%" stop-color="#1e90ff"/></linearGradient>
+              </defs>
+              <g transform="translate(26,6)">
+                <rect x="0" y="0" width="20" height="18" rx="5" fill="#292442" stroke="rgba(255,255,255,0.12)"/>
+                <rect x="24" y="0" width="20" height="18" rx="5" fill="rgba(46,213,115,0.22)" stroke="#2ed573" stroke-width="1.3"/>
+                <polygon points="34,3 40,9 34,15 28,9" fill="url(#gGem)"/>
+                <rect x="48" y="0" width="20" height="18" rx="5" fill="#292442" stroke="rgba(255,255,255,0.12)"/>
+
+                <rect x="0" y="21" width="20" height="18" rx="5" fill="rgba(46,213,115,0.22)" stroke="#2ed573" stroke-width="1.3"/>
+                <polygon points="10,24 16,30 10,36 4,30" fill="url(#gGem)"/>
+                <rect x="24" y="21" width="20" height="18" rx="5" fill="rgba(255,71,87,0.24)" stroke="#ff4757" stroke-width="1.4"/>
+                <circle cx="34" cy="31" r="5.5" fill="#ff4757"/>
+                <line x1="34" y1="23" x2="38" y2="21" stroke="#ffd32a" stroke-width="1.8" stroke-linecap="round"/>
+                <rect x="48" y="21" width="20" height="18" rx="5" fill="#292442" stroke="rgba(255,255,255,0.12)"/>
+
+                <rect x="0" y="42" width="20" height="18" rx="5" fill="#292442" stroke="rgba(255,255,255,0.12)"/>
+                <rect x="24" y="42" width="20" height="18" rx="5" fill="#292442" stroke="rgba(255,255,255,0.12)"/>
+                <rect x="48" y="42" width="20" height="18" rx="5" fill="rgba(46,213,115,0.22)" stroke="#2ed573" stroke-width="1.3"/>
+                <polygon points="58,45 64,51 58,57 52,51" fill="url(#gGem)"/>
+              </g>
+            </svg>
+          </div>
+          <div class="md-mg-meta">
+            <strong>Мины 3×3</strong>
+            <span>3–6 мин на поле</span>
+          </div>
+        </button>
+
+        <button class="md-mg-card mg-rocket" data-open-game="rocket">
+          <span class="md-mg-badge">CRASH</span>
+          <div class="md-mg-art" aria-hidden="true">
+            <svg viewBox="0 0 120 72" width="120" height="72" fill="none">
+              <defs>
+                <linearGradient id="gFlame" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#ff4757" stop-opacity="0"/><stop offset="55%" stop-color="#ff9f43"/><stop offset="100%" stop-color="#ffd32a"/></linearGradient>
+                <linearGradient id="gHull" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#c8d6e5"/></linearGradient>
+              </defs>
+              <circle cx="22" cy="18" r="1.6" fill="#fff" opacity="0.8"/>
+              <circle cx="96" cy="16" r="2" fill="#ffd32a" opacity="0.9"/>
+              <circle cx="88" cy="54" r="1.5" fill="#a29bfe" opacity="0.8"/>
+              <circle cx="32" cy="56" r="1.3" fill="#fff" opacity="0.6"/>
+              <path d="M18 62 Q40 50 56 36" stroke="url(#gFlame)" stroke-width="8" stroke-linecap="round"/>
+              <g transform="translate(66,28) rotate(42)">
+                <path d="M0 -20 C9 -10 10 4 8 14 L-8 14 C-10 4 -9 -10 0 -20Z" fill="url(#gHull)"/>
+                <path d="M-8 6 L-15 16 L-7 14Z" fill="#ff4757"/>
+                <path d="M8 6 L15 16 L7 14Z" fill="#ff4757"/>
+                <circle cx="0" cy="-3" r="4.5" fill="#1e90ff" stroke="#70a1ff" stroke-width="1.5"/>
+              </g>
+            </svg>
+          </div>
+          <div class="md-mg-meta">
+            <strong>Ракета</strong>
+            <span>Забери до взрыва</span>
+          </div>
+        </button>
+
+        <button class="md-mg-card mg-roulette" data-open-game="roulette">
+          <span class="md-mg-badge">до ×24</span>
+          <div class="md-mg-art" aria-hidden="true">
+            <svg viewBox="0 0 120 72" width="120" height="72" fill="none">
+              <circle cx="60" cy="36" r="30" fill="#1b1426" stroke="#ffd32a" stroke-width="3"/>
+              <circle cx="60" cy="36" r="23" fill="none" stroke="#e84118" stroke-width="9" stroke-dasharray="10 10"/>
+              <circle cx="60" cy="36" r="23" fill="none" stroke="#2ed573" stroke-width="9" stroke-dasharray="7 140" stroke-dashoffset="0"/>
+              <circle cx="60" cy="36" r="14" fill="#2c2238" stroke="#ffd32a" stroke-width="1.8"/>
+              <line x1="60" y1="24" x2="60" y2="48" stroke="#ffd32a" stroke-width="2"/>
+              <line x1="48" y1="36" x2="72" y2="36" stroke="#ffd32a" stroke-width="2"/>
+              <circle cx="60" cy="36" r="4.5" fill="#ffd32a"/>
+              <circle cx="77" cy="22" r="3.2" fill="#ffffff"/>
+            </svg>
+          </div>
+          <div class="md-mg-meta">
+            <strong>Рулетка</strong>
+            <span>Красное / Зеро / Чёрное</span>
+          </div>
+        </button>
+      </div>
+
+      <div class="md-game-card md-game-battle" data-open-game="battle" style="margin-top:12px">
+        <div class="md-game-online"><span class="md-dot-green"></span> 2 онлайн</div>
+        <div class="md-game-art">
+          <div class="tgs-wrap tgs-sz-md loaded"><img class="gift-preview-img" src="./gifts_preview/gift_5868659926187901653.webp" width="160" height="160" decoding="async" alt="" /></div>
+          <span class="md-vs-badge">VS</span>
+          <div class="tgs-wrap tgs-sz-md nft-dark-swan loaded"><img class="gift-preview-img" src="./gifts_preview/dark_swan.webp" width="160" height="160" decoding="async" alt="" /></div>
+        </div>
+        <div class="md-game-info">
+          <h3>Кейс батлы</h3>
+          <p>Кто выбьет больше, забирает всё</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: BONUSES -->
+    <section class="md-tab" id="tab-bonuses">
+      <h2 class="md-page-title">Бонусы</h2>
+
+      <!-- PROMO CODE CARD -->
+      <div class="md-card md-promo-card">
+        <h3 style="margin:0 0 4px">Промокод</h3>
+        <p class="md-muted md-small" style="margin:0 0 10px">Введи промокод и мгновенно получи звёзды на баланс</p>
+        <div class="md-promo-row">
+          <input type="text" id="promo-input" class="md-input" placeholder="ВВЕДИ КОД..." autocomplete="off" />
+          <button class="md-btn md-btn-primary" id="btn-apply-promo">Ввести</button>
+        </div>
+      </div>
+
+      <!-- FRIENDS / REFERRALS CARD -->
+      <div class="md-card md-ref-card">
+        <div class="md-ref-head">
+          <div>
+            <h3 style="margin:0">Друзья</h3>
+            <p class="md-muted md-small" style="margin:3px 0 0">+50 звёзд за каждого приглашённого друга</p>
+          </div>
+          <span class="md-ref-badge">+50 ★</span>
+        </div>
+        <div class="md-ref-stats">
+          <div class="md-ref-stat"><span class="md-muted md-small">Приглашено</span><strong id="ref-count">0</strong></div>
+          <div class="md-ref-stat"><span class="md-muted md-small">Заработано ★</span><strong id="ref-earned" class="md-star-text">★ 0</strong></div>
+        </div>
+        <div class="md-promo-row" style="margin-top:10px">
+          <input type="text" id="ref-link-input" class="md-input" readonly value="https://auragram-backend.onrender.com/microdrop/" />
+          <button class="md-btn md-btn-secondary" id="btn-copy-ref">Копировать</button>
+        </div>
+        <div id="ref-list" class="md-ref-list"></div>
+      </div>
+
+      <div class="md-card md-advent-card">
+        <div class="md-advent-top">
+          <div>
+            <h3>Новогодний адвент</h3>
+            <p class="md-muted" id="advent-sub">Звёзды + эксклюзивный NFT</p>
+          </div>
+          <div class="md-advent-badge">
+            <span class="md-advent-today">Сегодня</span>
+            <strong>26</strong>
+            <div class="tgs-wrap tgs-sz-xs loaded"><img class="gift-preview-img" src="./gifts_preview/gift_5868659926187901653.webp" width="160" height="160" decoding="async" alt="" /></div>
+          </div>
+        </div>
+        <p class="md-muted md-small" id="advent-progress">NFT, если до этого забрал 5 подарков. У тебя 0</p>
+        <div class="md-btn-row">
+          <button class="md-btn md-btn-primary" id="btn-claim-advent">Забрать подарок дня</button>
+          <button class="md-btn md-btn-secondary" id="btn-open-calendar">Календарь</button>
+        </div>
+      </div>
+
+      <div class="md-card md-daily-card">
+        <div class="md-daily-left">
+          <div class="md-daily-icon">🎁</div>
+          <div>
+            <h3>Ежедневный бонус</h3>
+            <p class="md-muted md-small">От 15 до 35 ★ раз в сутки</p>
+          </div>
+        </div>
+        <button class="md-btn md-btn-primary md-btn-sm" id="btn-claim-daily">Забрать</button>
+      </div>
+
+      <div class="md-card md-nick-card">
+        <div class="md-nick-head">
+          <div>
+            <h3>Бонус за ник</h3>
+            <p class="md-muted md-small">До 500 ★ каждый день</p>
+          </div>
+          <span class="md-lvl-pill" id="nick-lvl-pill">Уровень 1 · ★ 15</span>
+        </div>
+        <p class="md-small" style="margin:8px 0">Добавь <span class="md-tag-code">@MICRODROP</span> в имя профиля AuraGram</p>
+        <div class="md-nick-tiers">
+          <div><span>1 ур</span><strong>★ 15</strong></div>
+          <div><span>10 ур</span><strong>★ 50</strong></div>
+          <div><span>20 ур</span><strong>★ 100</strong></div>
+          <div><span>30 ур</span><strong>★ 250</strong></div>
+          <div><span>50 ур</span><strong>★ 500</strong></div>
+        </div>
+        <div class="md-btn-row" style="margin-top:10px">
+          <button class="md-btn md-btn-secondary" id="btn-copy-tag">Копировать</button>
+          <button class="md-btn md-btn-primary" id="btn-claim-nick">Проверить</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: LEADERBOARD -->
+    <section class="md-tab" id="tab-top">
+      <div class="md-top-header">
+        <h2 class="md-page-title">Топ игроков</h2>
+        <div class="md-seg">
+          <button class="md-seg-btn active" data-top="win">Выигрыш</button>
+          <button class="md-seg-btn" data-top="balance">Баланс</button>
+        </div>
+      </div>
+      <div class="md-podium" id="top-podium"></div>
+      <div class="md-top-list" id="top-list"></div>
+    </section>
+
+    <!-- TAB 5: PROFILE -->
+    <section class="md-tab" id="tab-profile">
+      <div class="md-prof-hero">
+        <div class="md-prof-avatar" id="prof-avatar">M</div>
+        <h2 id="prof-name">Игрок</h2>
+        <div class="md-prof-subrow"><span class="md-muted" id="prof-username">@user</span><span class="md-lvl-shield" id="prof-level-pill">🛡 Уровень 1</span></div>
+        <div class="md-prof-bal">
+          <span class="md-star-icon">★</span>
+          <span id="prof-balance">0</span>
+        </div>
+        <div class="md-btn-row" style="max-width:300px;margin:12px auto 0">
+          <button class="md-btn md-btn-primary" id="btn-prof-topup">Пополнить</button>
+          <button class="md-btn md-btn-secondary" id="btn-prof-withdraw">Вывести</button>
+        </div>
+      </div>
+
+      <div class="md-card md-best-card">
+        <div class="md-best-left">
+          <div class="md-best-icon" id="best-win-icon">★</div>
+          <div>
+            <div class="md-muted md-small">Лучший выигрыш</div>
+            <strong id="best-win-price">★ 0</strong>
+            <div class="md-muted md-small" id="best-win-sub">Открывай кейсы и играй!</div>
+          </div>
+        </div>
+        <span class="md-mult-badge" id="best-win-mult">×0</span>
+      </div>
+
+      <div class="md-card md-sound-row">
+        <div>
+          <strong>Звуки</strong>
+          <div class="md-muted md-small">Рулетка, игры и выигрыши</div>
+        </div>
+        <label class="md-switch">
+          <input type="checkbox" id="toggle-sound" checked />
+          <span class="md-slider"></span>
+        </label>
+      </div>
+
+      <div class="md-stats-grid">
+        <div class="md-stat-card"><span class="md-muted md-small">Оборот</span><strong id="st-turnover">★ 0</strong></div>
+        <div class="md-stat-card"><span class="md-muted md-small">Открыто кейсов</span><strong id="st-cases">0</strong></div>
+        <div class="md-stat-card"><span class="md-muted md-small">Окупились</span><strong id="st-profit">0%</strong></div>
+        <div class="md-stat-card"><span class="md-muted md-small">Любимый кейс</span><strong id="st-fav">—</strong></div>
+      </div>
+
+      <div class="md-inv-head">
+        <h3 class="md-section-title" style="margin:0">Инвентарь (<span id="inv-count">0</span>)</h3>
+        <button class="md-link-btn" id="btn-inv-all">Все &gt;</button>
+      </div>
+      <div class="md-inv-grid" id="inv-grid"></div>
+    </section>
+  </main>
+
+  <!-- BOTTOM NAV (5 TABS) -->
+  <nav class="md-nav">
+    <button class="md-nav-btn active" data-tab="cases">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+      <span>Кейсы</span>
+    </button>
+    <button class="md-nav-btn" data-tab="games">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="6"/><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><circle cx="15" cy="11" r="1" fill="currentColor"/><circle cx="17" cy="13" r="1" fill="currentColor"/></svg>
+      <span>Игры</span>
+    </button>
+    <button class="md-nav-btn" data-tab="bonuses">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+      <span>Бонусы</span>
+    </button>
+    <button class="md-nav-btn" data-tab="top">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+      <span>Топ</span>
+    </button>
+    <button class="md-nav-btn" data-tab="profile">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>Профиль</span>
+    </button>
+  </nav>
+
+  <!-- GENERIC BOTTOM SHEET / MODAL -->
+  <div class="md-modal-backdrop" id="md-modal-backdrop">
+    <div class="md-modal" id="md-modal">
+      <div class="md-modal-head">
+        <div class="md-modal-head-left">
+          <h3 id="md-modal-title">Кейс</h3>
+          <div class="md-modal-sub" id="md-modal-sub"></div>
+        </div>
+        <div class="md-modal-head-right">
+          <div class="md-modal-bal" id="md-modal-bal" style="display:none"><span class="md-star-icon">★</span> <span id="md-modal-bal-val">0</span></div>
+          <button class="md-modal-close" id="md-modal-close">✕</button>
+        </div>
+      </div>
+      <div class="md-modal-body" id="md-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- BOTTOM SHEET PICKER (Upgrader Stake / Target & Full Inventory) -->
+  <div class="md-picker-backdrop" id="md-picker-backdrop">
+    <div class="md-picker-sheet" id="md-picker-sheet">
+      <div class="md-picker-handle"></div>
+      <div class="md-modal-head">
+        <h3 id="md-picker-title">Выбери</h3>
+        <button class="md-modal-close" id="md-picker-close">✕</button>
+      </div>
+      <div id="md-picker-body" style="overflow-y:auto;padding:0 14px 18px"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="md-toast" id="md-toast"></div>
+  <script src="./app.js?v=10"></script>
+</body>
+</html>
